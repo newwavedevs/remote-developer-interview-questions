@@ -6,12 +6,12 @@ Maintained by [New Wave Devs](https://newwavedevs.com), an IT staff augmentation
 
 ## Stacks
 
-| Stack | Questions and red flags | Full hiring guide |
-| --- | --- | --- |
-| JavaScript / TypeScript | [javascript.md](javascript.md) | [How to Hire Dedicated JavaScript Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-javascript-developers/) |
-| Next.js | [nextjs.md](nextjs.md) | [How to Hire Dedicated Next.js Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-next-js-developers/) |
-| Ruby on Rails | [ruby-on-rails.md](ruby-on-rails.md) | [How to Hire Dedicated Ruby on Rails Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-ruby-on-rails-developers/) |
-| Rust | [rust.md](rust.md) | [How to Hire Dedicated Rust Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-rust-developers/) |
+| Stack | Questions and red flags | Full hiring guide | Hire |
+| --- | --- | --- | --- |
+| JavaScript / TypeScript | [javascript.md](javascript.md) | [How to Hire Dedicated JavaScript Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-javascript-developers/) | [Hire dedicated JavaScript developers](https://newwavedevs.com/hire-javascript-developers/) |
+| Next.js | [nextjs.md](nextjs.md) | [How to Hire Dedicated Next.js Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-next-js-developers/) | [Hire dedicated Next.js developers](https://newwavedevs.com/hire-next-js-developers/) |
+| Ruby on Rails | [ruby-on-rails.md](ruby-on-rails.md) | [How to Hire Dedicated Ruby on Rails Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-ruby-on-rails-developers/) | [Hire dedicated Ruby on Rails developers](https://newwavedevs.com/hire-ror-developers/) |
+| Rust | [rust.md](rust.md) | [How to Hire Dedicated Rust Developers](https://newwavedevs.com/blog/how-to-hire-dedicated-rust-developers/) | [Hire dedicated Rust developers](https://newwavedevs.com/hire-rust-developers/) |
 
 More stacks are added as new guides are published.
 
@@ -21,6 +21,10 @@ More stacks are added as new guides are published.
 - Prefer open conversation over trick questions: follow up on what the candidate actually built and owned.
 - A good answer names a trade-off, a real incident or a measurement. A weak answer stays at the level of framework features.
 - Treat the red flags as prompts to dig deeper, not as automatic rejections.
+
+## Full vetting checklist
+
+These questions cover one part of the process. The complete checklist our CTO uses before a client sees any profile (CV and portfolio review, live coding, systems conversation, English check) is public: [CTO vetting checklist](https://newwavedevs.com/cto-vetting-checklist/).
 
 ## Contributing
 
