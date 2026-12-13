@@ -24,7 +24,12 @@ More stacks are added as new guides are published.
 
 ## Full vetting checklist
 
-These questions cover one part of the process. The complete checklist our CTO uses before a client sees any profile (CV and portfolio review, live coding, systems conversation, English check) is public: [CTO vetting checklist](https://newwavedevs.com/cto-vetting-checklist/).
+These questions cover one part of the process. The complete checklist our CTO uses before a client sees any profile (CV and portfolio review, live coding, a system design interview about the candidate's own projects and an English check) is public: [CTO vetting checklist](https://newwavedevs.com/cto-vetting-checklist/).
+
+## Related
+
+- [AI code review checklist](https://github.com/newwavedevs/ai-code-review-checklist): what a reviewer looks for in pull requests written with AI coding tools, plus a pull request template.
+- [AGENTS.md template](https://github.com/newwavedevs/agents-md-template): a short AGENTS.md / CLAUDE.md template for AI coding agents and new engineers.
 
 ## Contributing
 
